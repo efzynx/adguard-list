@@ -1,0 +1,6 @@
+! TikTok
+||tiktok.com^
+||tiktokcdn.com^
+||tiktokv.com^
+||ibyteimg.com^
+||musical.ly^

@@ -1,0 +1,6 @@
+! Anti-bypass - endpoint DNS aman pihak ketiga
+||mozilla.cloudflare-dns.com^
+||cloudflare-dns.com^
+||dns.google^
+||dns.quad9.net^
+||doh.opendns.com^
