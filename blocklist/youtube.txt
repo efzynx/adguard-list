@@ -5,3 +5,4 @@
 ||googlevideo.com^
 ||ytimg.com^
 ||youtubei.googleapis.com^
+||gvt1.com^
